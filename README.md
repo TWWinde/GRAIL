@@ -10,6 +10,9 @@
 ## Overview
 
 **GRAIL** is a post-compression weight compensation framework that recovers the performance of structured compressed models. It leverages Gram matrix statistics and ridge regression to compensate for information loss without expensive retraining.
+<p align="center">
+<img width="100%" alt="image" src="grail-llm/figures/main.png">    
+</p>
 
 This repository contains implementations for:
 1. **Large Language Models (LLMs)**: LLaMA, LLaMA-2
